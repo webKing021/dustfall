@@ -97,3 +97,13 @@ Open-source software this project depends on (installed through npm, not copied 
 - [FBX2glTF](https://github.com/facebookincubator/FBX2glTF) and [glTF Transform](https://github.com/donmccurdy/glTF-Transform) were used once to convert and shrink the models
 
 No game code was copied from any other repository.
+
+## Contributing
+
+Contributions are welcome. For a bug fix or a small improvement, open a pull request. For something bigger, please
+open an issue first so we can agree on the idea. Keep new story, characters and art original, or use CC0 assets and
+add them to `public/assets/CREDITS.txt`.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The third-party art stays under CC0, as listed in the credits.
